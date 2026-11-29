@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "count": 9,
   "items": [
     {
@@ -13,18 +13,8 @@
       ]
     },
     {
-      "title": "Exclusive Ferrari Team Paddock Experience",
-      "kind": "Sports",
-      "meta": "Yas Marina Circuit · December 4–6, 2026",
-      "image": "https://assets.superlogic.com/eae1928c-8b5f-4f05-b5e3-a6d42f7a40e5.jpg",
-      "points": [
-        "Ferrari team hospitality above the pit lane with race viewing",
-        "Open bar throughout the hospitality experience"
-      ]
-    },
-    {
       "title": "The Ultimate Private 17-Course Omakase Experience with Sake",
-      "kind": "Culinary",
+      "kind": "Dining",
       "meta": "",
       "image": "https://assets.superlogic.com/a74e2214-437d-4ffe-8a95-b096898c879e.jpg",
       "points": [
@@ -84,12 +74,21 @@
     },
     {
       "title": "Two Night Hamilton Island Great Barrier Reef Escape",
-      "kind": "Lifestyle",
+      "kind": "Experience",
       "meta": "",
       "image": "https://assets.superlogic.com/db570030-e194-43b3-814d-d7c866e9c146.jpg",
       "points": [
         "3 days / 2 nights accommodations at the Reef View Hotel on Hamilton Island, featuring a…",
         "Great Barrier Reef Snorkeling Adventure"
+      ]
+    },
+    {
+      "title": "Nashville Nights Hosted by Chuck Wicks for One",
+      "kind": "Music",
+      "meta": "",
+      "image": "https://assets.superlogic.com/7b257e7f-b66a-41b0-9e3f-0646f362684d.jpg",
+      "points": [
+        "John Lewis Way N, Nashville, TN 37219, United States © 2026."
       ]
     }
   ]
