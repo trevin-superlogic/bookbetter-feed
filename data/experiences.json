@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-02",
   "count": 9,
   "items": [
     {
@@ -53,6 +53,16 @@
       ]
     },
     {
+      "title": "Queens of the Stone Age",
+      "kind": "Music",
+      "meta": "",
+      "image": "https://assets.superlogic.com/9dcc5e8d-c99e-4a03-a957-d0e58808604f.jpg",
+      "points": [
+        "General admission floor ticket to see Queens of the Stone Age.",
+        "Private pre-show hospitality featuring food and drinks in Los Angeles."
+      ]
+    },
+    {
       "title": "Exclusive Table At The 2027 Grand Prix Ball",
       "kind": "Sports",
       "meta": "",
@@ -65,12 +75,9 @@
     {
       "title": "Masters Golf Tournament for Two",
       "kind": "Sports",
-      "meta": "Augusta National Golf Club",
-      "image": "https://assets.superlogic.com/ed27390a-bdd5-42c2-a6cf-fb5de86fc683.jpg",
-      "points": [
-        "Two tickets to Tuesday's Masters Practice Round",
-        "Two tickets to Wednesday's Par 3 Contest"
-      ]
+      "meta": "",
+      "image": "https://assets.superlogic.com/82ebbc9a-637d-4d86-a2bc-dd158dbc98b2.jpg",
+      "points": []
     },
     {
       "title": "Calgary Stampede Three Night Experience for Two",
@@ -80,16 +87,6 @@
       "points": [
         "Two Grandstand tickets to two days of rodeo competition",
         "Two Grandstand tickets to one evening show featuring the GMC Rangeland Derby and…"
-      ]
-    },
-    {
-      "title": "Two Night Hamilton Island Great Barrier Reef Escape",
-      "kind": "Lifestyle",
-      "meta": "",
-      "image": "https://assets.superlogic.com/db570030-e194-43b3-814d-d7c866e9c146.jpg",
-      "points": [
-        "3 days / 2 nights accommodations at the Reef View Hotel on Hamilton Island, featuring a…",
-        "Great Barrier Reef Snorkeling Adventure"
       ]
     }
   ]
