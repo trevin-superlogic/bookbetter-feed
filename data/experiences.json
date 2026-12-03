@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "count": 9,
   "items": [
     {
@@ -10,16 +10,6 @@
       "points": [
         "Sunday superyacht hospitality for one guest",
         "Circuit viewing during the Monaco Grand Prix"
-      ]
-    },
-    {
-      "title": "Exclusive Ferrari Team Paddock Experience",
-      "kind": "Sports",
-      "meta": "Yas Marina Circuit · December 4–6, 2026",
-      "image": "https://assets.superlogic.com/eae1928c-8b5f-4f05-b5e3-a6d42f7a40e5.jpg",
-      "points": [
-        "Ferrari team hospitality above the pit lane with race viewing",
-        "Open bar throughout the hospitality experience"
       ]
     },
     {
@@ -75,9 +65,12 @@
     {
       "title": "Masters Golf Tournament for Two",
       "kind": "Sports",
-      "meta": "",
+      "meta": "Augusta National Golf Club",
       "image": "https://assets.superlogic.com/82ebbc9a-637d-4d86-a2bc-dd158dbc98b2.jpg",
-      "points": []
+      "points": [
+        "Two tickets to Tuesday's Masters Practice Round",
+        "Two tickets to Wednesday's Par 3 Contest"
+      ]
     },
     {
       "title": "Calgary Stampede Three Night Experience for Two",
@@ -87,6 +80,16 @@
       "points": [
         "Two Grandstand tickets to two days of rodeo competition",
         "Two Grandstand tickets to one evening show featuring the GMC Rangeland Derby and…"
+      ]
+    },
+    {
+      "title": "Two Night Hamilton Island Great Barrier Reef Escape",
+      "kind": "Lifestyle",
+      "meta": "",
+      "image": "https://assets.superlogic.com/db570030-e194-43b3-814d-d7c866e9c146.jpg",
+      "points": [
+        "3 days / 2 nights accommodations at the Reef View Hotel on Hamilton Island, featuring a…",
+        "Great Barrier Reef Snorkeling Adventure"
       ]
     }
   ]
