@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "count": 9,
   "items": [
     {
@@ -10,6 +10,16 @@
       "points": [
         "Sunday superyacht hospitality for one guest",
         "Circuit viewing during the Monaco Grand Prix"
+      ]
+    },
+    {
+      "title": "2027 Singapore Grand Prix: Ferrari Team Paddock VIP Experience for One Guest",
+      "kind": "Sports",
+      "meta": "October 10, 2027",
+      "image": "https://assets.superlogic.com/00a3ad3e-1ae0-4fce-ac0e-17f0e9f53ea6.jpeg",
+      "points": [
+        "One three-day Ferrari Team Paddock hospitality ticket",
+        "Ferrari team hospitality above the pit lane with premium race viewing"
       ]
     },
     {
@@ -80,16 +90,6 @@
       "points": [
         "Two Grandstand tickets to two days of rodeo competition",
         "Two Grandstand tickets to one evening show featuring the GMC Rangeland Derby and…"
-      ]
-    },
-    {
-      "title": "Two Night Hamilton Island Great Barrier Reef Escape",
-      "kind": "Lifestyle",
-      "meta": "",
-      "image": "https://assets.superlogic.com/db570030-e194-43b3-814d-d7c866e9c146.jpg",
-      "points": [
-        "3 days / 2 nights accommodations at the Reef View Hotel on Hamilton Island, featuring a…",
-        "Great Barrier Reef Snorkeling Adventure"
       ]
     }
   ]
