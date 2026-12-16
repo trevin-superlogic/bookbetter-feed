@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "count": 9,
   "items": [
     {
@@ -20,6 +20,16 @@
       "points": [
         "Sunday superyacht hospitality for one guest",
         "Circuit viewing during the Monaco Grand Prix"
+      ]
+    },
+    {
+      "title": "Exclusive Ferrari Team Paddock Experience",
+      "kind": "Sports",
+      "meta": "Yas Marina Circuit · December 10–12, 2027",
+      "image": "https://assets.superlogic.com/eae1928c-8b5f-4f05-b5e3-a6d42f7a40e5.jpg",
+      "points": [
+        "Ferrari team hospitality above the pit lane with race viewing",
+        "Open bar throughout the hospitality experience"
       ]
     },
     {
@@ -80,16 +90,6 @@
       "points": [
         "One Gold VIP ticket to U2 with Stephen Wilson Jr.",
         "Special VIP merchandise package shipped after the show"
-      ]
-    },
-    {
-      "title": "Queens of the Stone Age",
-      "kind": "Music",
-      "meta": "",
-      "image": "https://assets.superlogic.com/9dcc5e8d-c99e-4a03-a957-d0e58808604f.jpg",
-      "points": [
-        "General admission floor ticket to see Queens of the Stone Age.",
-        "Private pre-show hospitality featuring food and drinks in Los Angeles."
       ]
     }
   ]
