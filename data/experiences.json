@@ -67,10 +67,7 @@
       "kind": "Experience",
       "meta": "",
       "image": "https://assets.superlogic.com/ANTARCTICA-adventure-gp.jpg",
-      "points": [
-        "3-Day Arctic Adventure for Two",
-        "Scenic Arctic Route"
-      ]
+      "points": []
     },
     {
       "title": "Oasis: The Ultimate Floor Concert Experience for Two",
@@ -85,11 +82,10 @@
     {
       "title": "U2: Gold VIP Experience at MetLife Stadium For Two",
       "kind": "Music",
-      "meta": "August 26, 2027",
+      "meta": "",
       "image": "https://assets.superlogic.com/3a10cd14-0985-469f-b1be-7dcda6277557.jpg",
       "points": [
-        "One Gold VIP ticket to U2 with Stephen Wilson Jr.",
-        "Special VIP merchandise package shipped after the show"
+        "MetLife Stadium, 1 MetLife Stadium Dr, East Rutherford, New Jersey 07073, United States ©…"
       ]
     }
   ]
