@@ -15,6 +15,8 @@
  *   MAX_POINTS      optional  default 2
  *   OUT             optional  default data/experiences.json
  *   DEBUG_DIR       optional  if set, raw page text is saved there for tuning (contains prices: keep private)
+ *   LISTING_TRIES   optional  default 4; how many times to try the listing before failing
+ *   LISTING_WAIT_MS optional  default 30000; wait before the 2nd try, doubled then tripled for later tries
  */
 import { mkdir, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
@@ -28,6 +30,8 @@ const MAX_ITEMS = Number(process.env.MAX_ITEMS || 9)
 const MAX_POINTS = Number(process.env.MAX_POINTS || 2)
 const OUT = process.env.OUT || "data/experiences.json"
 const DEBUG_DIR = process.env.DEBUG_DIR || ""
+const LISTING_TRIES = Number(process.env.LISTING_TRIES || 4)
+const LISTING_WAIT_MS = Number(process.env.LISTING_WAIT_MS || 30000)
 
 const PRICE = /[$€£¥]\s?\d|\d[\d,.]*\s?(usd|eur|gbp|usdc|usdt|btc|eth|cro)\b|\b(price|priced|pricing|per person|pp|from \d|cost|fee|deposit|refund)\b/i
 const INCLUDED_HEADING = /(what.?s included|includes?|included|what you get|your experience|the experience|highlights|package)/i
@@ -143,18 +147,41 @@ function title(page) {
     return scrub(raw)
 }
 
+/**
+ * The reader sometimes has a bad moment: it refuses the request (401 on Nov 24) or hands back the page
+ * without its experience links (Dec 19). Both cleared up minutes later, so the listing is tried
+ * several times, waiting longer each time, before the run gives up.
+ */
+async function readListing(origin) {
+    for (let attempt = 1; ; attempt++) {
+        let listing = {}, candidates = [], all = [], detailUrls = [], problem = ""
+        try {
+            listing = await read(SOURCE_URL)
+            candidates = [
+                ...pairs(listing.links).map(([, url]) => url),
+                ...[...String(listing.content || "").matchAll(/\]\((https?:\/\/[^)\s]+|\/[^)\s]+)\)/g)].map((m) => m[1]),
+            ]
+            all = [...new Set(candidates.map((u) => { try { return new URL(u, origin).href.split("#")[0] } catch { return "" } }))].filter((u) => u.startsWith(origin))
+            detailUrls = all.filter((u) => DETAIL_PATTERN.test(new URL(u).pathname)).slice(0, MAX_ITEMS)
+        } catch (err) {
+            problem = err.message
+        }
+        if (detailUrls.length) return { listing, candidates, all, detailUrls }
+        if (attempt >= LISTING_TRIES) {
+            if (problem) throw new Error(problem + " (after " + LISTING_TRIES + " tries)")
+            return { listing, candidates, all, detailUrls }
+        }
+        const wait = LISTING_WAIT_MS * attempt
+        console.log("Listing try " + attempt + "/" + LISTING_TRIES + ": " + (problem || "no experience pages found") + ". Trying again in " + Math.round(wait / 1000) + "s.")
+        await sleep(wait)
+    }
+}
+
 async function main() {
     if (!SOURCE_URL) throw new Error("SOURCE_URL is not set")
     const origin = new URL(SOURCE_URL).origin
-    const listing = await read(SOURCE_URL)
+    const { listing, candidates, all, detailUrls } = await readListing(origin)
     if (DEBUG_DIR) { await mkdir(DEBUG_DIR, { recursive: true }); await writeFile(join(DEBUG_DIR, "listing.md"), String(listing.content || "")) }
-
-    const candidates = [
-        ...pairs(listing.links).map(([, url]) => url),
-        ...[...String(listing.content || "").matchAll(/\]\((https?:\/\/[^)\s]+|\/[^)\s]+)\)/g)].map((m) => m[1]),
-    ]
-    const all = [...new Set(candidates.map((u) => { try { return new URL(u, origin).href.split("#")[0] } catch { return "" } }))].filter((u) => u.startsWith(origin))
-    const detailUrls = all.filter((u) => DETAIL_PATTERN.test(new URL(u).pathname)).slice(0, MAX_ITEMS)
     console.log("Listing read. Experience pages found: " + detailUrls.length)
     if (DEBUG_DIR) {
         const paths = [...new Set(candidates.map((u) => { try { const x = new URL(u, origin); return x.origin === origin ? x.pathname : "" } catch { return "" } }).filter(Boolean))]
