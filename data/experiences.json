@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "count": 9,
   "items": [
     {
@@ -13,11 +13,14 @@
       ]
     },
     {
-      "title": "Monaco Grand Prix",
+      "title": "The request could not be satisfied",
       "kind": "Sports",
       "meta": "",
-      "image": "https://assets.superlogic.com/bb780e1c-7175-4a34-bf05-007af8caa0d1.jpg",
-      "points": []
+      "image": "",
+      "points": [
+        "We can't connect to the server for this app or website at this time.",
+        "There might be too much traffic or a configuration error."
+      ]
     },
     {
       "title": "Exclusive Ferrari Team Paddock Experience",
@@ -30,23 +33,23 @@
       ]
     },
     {
-      "title": "The request could not be satisfied",
+      "title": "2027 Singapore Grand Prix: Ferrari Team Paddock VIP Experience for One Guest",
       "kind": "Sports",
+      "meta": "October 10, 2027",
+      "image": "https://assets.superlogic.com/00a3ad3e-1ae0-4fce-ac0e-17f0e9f53ea6.jpeg",
+      "points": [
+        "One three-day Ferrari Team Paddock hospitality ticket",
+        "Ferrari team hospitality above the pit lane with premium race viewing"
+      ]
+    },
+    {
+      "title": "The request could not be satisfied",
+      "kind": "Culinary",
       "meta": "",
       "image": "",
       "points": [
         "We can't connect to the server for this app or website at this time.",
         "There might be too much traffic or a configuration error."
-      ]
-    },
-    {
-      "title": "The Ultimate Private 17-Course Omakase Experience with Sake",
-      "kind": "Culinary",
-      "meta": "",
-      "image": "https://assets.superlogic.com/a74e2214-437d-4ffe-8a95-b096898c879e.jpg",
-      "points": [
-        "A dedicated sushi chef providing one-on-one engagement and storytelling throughout the…",
-        "Curated 17-course omakase tasting menu featuring premium seasonal fish sourced from Japan…"
       ]
     },
     {
@@ -70,13 +73,13 @@
       ]
     },
     {
-      "title": "Oasis: The Ultimate Floor Concert Experience for Two",
+      "title": "The request could not be satisfied",
       "kind": "Music",
-      "meta": "August 10, 2027",
-      "image": "https://assets.superlogic.com/f2b4b6a9-78cc-4ab6-945c-b22bc7164588.jpg",
+      "meta": "",
+      "image": "",
       "points": [
-        "Two premium floor tickets to Oasis",
-        "Floor-level access at Gillette Stadium"
+        "We can't connect to the server for this app or website at this time.",
+        "There might be too much traffic or a configuration error."
       ]
     },
     {
