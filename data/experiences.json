@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-26",
   "count": 9,
   "items": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "title": "Monaco Grand Prix",
-      "kind": "Sports",
+      "kind": "Motorsport",
       "meta": "Monaco Harbour, Monaco",
       "image": "https://assets.superlogic.com/bb780e1c-7175-4a34-bf05-007af8caa0d1.jpg",
       "points": [
@@ -23,20 +23,23 @@
       ]
     },
     {
-      "title": "Exclusive Ferrari Team Paddock Experience",
-      "kind": "Sports",
+      "title": "The request could not be satisfied",
+      "kind": "Experience",
       "meta": "",
-      "image": "https://assets.superlogic.com/eae1928c-8b5f-4f05-b5e3-a6d42f7a40e5.jpg",
-      "points": []
+      "image": "",
+      "points": [
+        "We can't connect to the server for this app or website at this time.",
+        "There might be too much traffic or a configuration error."
+      ]
     },
     {
-      "title": "2027 Singapore Grand Prix: Ferrari Team Paddock VIP Experience for One Guest",
-      "kind": "Sports",
-      "meta": "October 10, 2027",
-      "image": "https://assets.superlogic.com/00a3ad3e-1ae0-4fce-ac0e-17f0e9f53ea6.jpeg",
+      "title": "The request could not be satisfied",
+      "kind": "Experience",
+      "meta": "",
+      "image": "",
       "points": [
-        "One three-day Ferrari Team Paddock hospitality ticket",
-        "Ferrari team hospitality above the pit lane with premium race viewing"
+        "We can't connect to the server for this app or website at this time.",
+        "There might be too much traffic or a configuration error."
       ]
     },
     {
@@ -72,11 +75,10 @@
     {
       "title": "Oasis: The Ultimate Floor Concert Experience for Two",
       "kind": "Music",
-      "meta": "August 10, 2027",
+      "meta": "",
       "image": "https://assets.superlogic.com/f2b4b6a9-78cc-4ab6-945c-b22bc7164588.jpg",
       "points": [
-        "Two premium floor tickets to Oasis",
-        "Floor-level access at Gillette Stadium"
+        "Gillette Stadium, Foxborough, Massachusetts 02035, United States © 2026."
       ]
     },
     {
