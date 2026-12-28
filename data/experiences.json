@@ -1,20 +1,20 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-28",
   "count": 9,
   "items": [
     {
-      "title": "The request could not be satisfied",
+      "title": "John Mayer at Sphere: Emerald Elite VIP Experience for Two",
       "kind": "Music",
-      "meta": "",
-      "image": "",
+      "meta": "May 7, 2027",
+      "image": "https://assets.superlogic.com/573fc479-c361-43aa-880d-fec729279cc5.jpg",
       "points": [
-        "We can't connect to the server for this app or website at this time.",
-        "There might be too much traffic or a configuration error."
+        "Two Emerald Elite Package tickets to John Mayer at Sphere",
+        "Private pre-show hospitality featuring food and drinks"
       ]
     },
     {
       "title": "Monaco Grand Prix",
-      "kind": "Motorsport",
+      "kind": "Sports",
       "meta": "Monaco Harbour, Monaco",
       "image": "https://assets.superlogic.com/bb780e1c-7175-4a34-bf05-007af8caa0d1.jpg",
       "points": [
@@ -23,28 +23,28 @@
       ]
     },
     {
-      "title": "The request could not be satisfied",
-      "kind": "Experience",
-      "meta": "",
-      "image": "",
+      "title": "Exclusive Ferrari Team Paddock Experience",
+      "kind": "Sports",
+      "meta": "Yas Marina Circuit · December 10–12, 2027",
+      "image": "https://assets.superlogic.com/eae1928c-8b5f-4f05-b5e3-a6d42f7a40e5.jpg",
       "points": [
-        "We can't connect to the server for this app or website at this time.",
-        "There might be too much traffic or a configuration error."
+        "Ferrari team hospitality above the pit lane with race viewing",
+        "Open bar throughout the hospitality experience"
       ]
     },
     {
-      "title": "The request could not be satisfied",
-      "kind": "Experience",
-      "meta": "",
-      "image": "",
+      "title": "2027 Singapore Grand Prix: Ferrari Team Paddock VIP Experience for One Guest",
+      "kind": "Sports",
+      "meta": "October 10, 2027",
+      "image": "https://assets.superlogic.com/00a3ad3e-1ae0-4fce-ac0e-17f0e9f53ea6.jpeg",
       "points": [
-        "We can't connect to the server for this app or website at this time.",
-        "There might be too much traffic or a configuration error."
+        "One three-day Ferrari Team Paddock hospitality ticket",
+        "Ferrari team hospitality above the pit lane with premium race viewing"
       ]
     },
     {
       "title": "The Ultimate Private 17-Course Omakase Experience with Sake",
-      "kind": "Culinary",
+      "kind": "Dining",
       "meta": "",
       "image": "https://assets.superlogic.com/a74e2214-437d-4ffe-8a95-b096898c879e.jpg",
       "points": [
@@ -75,10 +75,11 @@
     {
       "title": "Oasis: The Ultimate Floor Concert Experience for Two",
       "kind": "Music",
-      "meta": "",
+      "meta": "August 10, 2027",
       "image": "https://assets.superlogic.com/f2b4b6a9-78cc-4ab6-945c-b22bc7164588.jpg",
       "points": [
-        "Gillette Stadium, Foxborough, Massachusetts 02035, United States © 2026."
+        "Two premium floor tickets to Oasis",
+        "Floor-level access at Gillette Stadium"
       ]
     },
     {
